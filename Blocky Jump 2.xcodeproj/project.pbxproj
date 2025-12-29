@@ -1,0 +1,687 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B287B1A52F02075100C83BA3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B1A42F02075100C83BA3 /* AppDelegate.swift */; };
+		B287B1A72F02075100C83BA3 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B1A62F02075100C83BA3 /* GameViewController.swift */; };
+		B287B1AA2F02075100C83BA3 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = B287B1A92F02075100C83BA3 /* Base */; };
+		B287B1AD2F02075100C83BA3 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = B287B1AC2F02075100C83BA3 /* Base */; };
+		B287B1B52F02075100C83BA3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B1B42F02075100C83BA3 /* AppDelegate.swift */; };
+		B287B1B72F02075100C83BA3 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B1B62F02075100C83BA3 /* GameViewController.swift */; };
+		B287B1BA2F02075100C83BA3 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = B287B1B92F02075100C83BA3 /* Base */; };
+		B287B1BD2F02075100C83BA3 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = B287B1BC2F02075100C83BA3 /* Base */; };
+		B287B1C52F02075100C83BA3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B1C42F02075100C83BA3 /* AppDelegate.swift */; };
+		B287B1C72F02075100C83BA3 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B1C62F02075100C83BA3 /* GameViewController.swift */; };
+		B287B1CA2F02075100C83BA3 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = B287B1C92F02075100C83BA3 /* Base */; };
+		B287B1CC2F02075100C83BA3 /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = B287B1992F02074A00C83BA3 /* Actions.sks */; };
+		B287B1CD2F02075100C83BA3 /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = B287B1992F02074A00C83BA3 /* Actions.sks */; };
+		B287B1CE2F02075100C83BA3 /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = B287B1992F02074A00C83BA3 /* Actions.sks */; };
+		B287B1CF2F02075100C83BA3 /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = B287B19A2F02074A00C83BA3 /* GameScene.sks */; };
+		B287B1D02F02075100C83BA3 /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = B287B19A2F02074A00C83BA3 /* GameScene.sks */; };
+		B287B1D12F02075100C83BA3 /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = B287B19A2F02074A00C83BA3 /* GameScene.sks */; };
+		B287B1D22F02075100C83BA3 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B19B2F02074A00C83BA3 /* GameScene.swift */; };
+		B287B1D32F02075100C83BA3 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B19B2F02074A00C83BA3 /* GameScene.swift */; };
+		B287B1D42F02075100C83BA3 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287B19B2F02074A00C83BA3 /* GameScene.swift */; };
+		B287B1D52F02075100C83BA3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B287B19C2F02075100C83BA3 /* Assets.xcassets */; };
+		B287B1D62F02075100C83BA3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B287B19C2F02075100C83BA3 /* Assets.xcassets */; };
+		B287B1D72F02075100C83BA3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B287B19C2F02075100C83BA3 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B287B1992F02074A00C83BA3 /* Actions.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Actions.sks; sourceTree = "<group>"; };
+		B287B19A2F02074A00C83BA3 /* GameScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = GameScene.sks; sourceTree = "<group>"; };
+		B287B19B2F02074A00C83BA3 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		B287B19C2F02075100C83BA3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B287B1A12F02075100C83BA3 /* Blocky Jump 2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Blocky Jump 2.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B287B1A42F02075100C83BA3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B287B1A62F02075100C83BA3 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		B287B1A92F02075100C83BA3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		B287B1AC2F02075100C83BA3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B287B1B22F02075100C83BA3 /* Blocky Jump 2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Blocky Jump 2.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B287B1B42F02075100C83BA3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B287B1B62F02075100C83BA3 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		B287B1B92F02075100C83BA3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		B287B1BC2F02075100C83BA3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B287B1C22F02075100C83BA3 /* Blocky Jump 2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Blocky Jump 2.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B287B1C42F02075100C83BA3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B287B1C62F02075100C83BA3 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		B287B1C92F02075100C83BA3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		B287B1CB2F02075100C83BA3 /* Blocky_Jump_2_macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Blocky_Jump_2_macOS.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B287B19E2F02075100C83BA3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B287B1AF2F02075100C83BA3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B287B1BF2F02075100C83BA3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B287B1932F02074900C83BA3 = {
+			isa = PBXGroup;
+			children = (
+				B287B1982F02074A00C83BA3 /* Blocky Jump 2 Shared */,
+				B287B1A32F02075100C83BA3 /* Blocky Jump 2 iOS */,
+				B287B1B32F02075100C83BA3 /* Blocky Jump 2 tvOS */,
+				B287B1C32F02075100C83BA3 /* Blocky Jump 2 macOS */,
+				B287B1A22F02075100C83BA3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B287B1982F02074A00C83BA3 /* Blocky Jump 2 Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B287B1992F02074A00C83BA3 /* Actions.sks */,
+				B287B19A2F02074A00C83BA3 /* GameScene.sks */,
+				B287B19B2F02074A00C83BA3 /* GameScene.swift */,
+				B287B19C2F02075100C83BA3 /* Assets.xcassets */,
+			);
+			path = "Blocky Jump 2 Shared";
+			sourceTree = "<group>";
+		};
+		B287B1A22F02075100C83BA3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B287B1A12F02075100C83BA3 /* Blocky Jump 2.app */,
+				B287B1B22F02075100C83BA3 /* Blocky Jump 2.app */,
+				B287B1C22F02075100C83BA3 /* Blocky Jump 2.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B287B1A32F02075100C83BA3 /* Blocky Jump 2 iOS */ = {
+			isa = PBXGroup;
+			children = (
+				B287B1A42F02075100C83BA3 /* AppDelegate.swift */,
+				B287B1A62F02075100C83BA3 /* GameViewController.swift */,
+				B287B1A82F02075100C83BA3 /* Main.storyboard */,
+				B287B1AB2F02075100C83BA3 /* LaunchScreen.storyboard */,
+			);
+			path = "Blocky Jump 2 iOS";
+			sourceTree = "<group>";
+		};
+		B287B1B32F02075100C83BA3 /* Blocky Jump 2 tvOS */ = {
+			isa = PBXGroup;
+			children = (
+				B287B1B42F02075100C83BA3 /* AppDelegate.swift */,
+				B287B1B62F02075100C83BA3 /* GameViewController.swift */,
+				B287B1B82F02075100C83BA3 /* Main.storyboard */,
+				B287B1BB2F02075100C83BA3 /* LaunchScreen.storyboard */,
+			);
+			path = "Blocky Jump 2 tvOS";
+			sourceTree = "<group>";
+		};
+		B287B1C32F02075100C83BA3 /* Blocky Jump 2 macOS */ = {
+			isa = PBXGroup;
+			children = (
+				B287B1C42F02075100C83BA3 /* AppDelegate.swift */,
+				B287B1C62F02075100C83BA3 /* GameViewController.swift */,
+				B287B1C82F02075100C83BA3 /* Main.storyboard */,
+				B287B1CB2F02075100C83BA3 /* Blocky_Jump_2_macOS.entitlements */,
+			);
+			path = "Blocky Jump 2 macOS";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B287B1A02F02075100C83BA3 /* Blocky Jump 2 iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B287B1DA2F02075100C83BA3 /* Build configuration list for PBXNativeTarget "Blocky Jump 2 iOS" */;
+			buildPhases = (
+				B287B19D2F02075100C83BA3 /* Sources */,
+				B287B19E2F02075100C83BA3 /* Frameworks */,
+				B287B19F2F02075100C83BA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Blocky Jump 2 iOS";
+			productName = "Blocky Jump 2 iOS";
+			productReference = B287B1A12F02075100C83BA3 /* Blocky Jump 2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B287B1B12F02075100C83BA3 /* Blocky Jump 2 tvOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B287B1DD2F02075100C83BA3 /* Build configuration list for PBXNativeTarget "Blocky Jump 2 tvOS" */;
+			buildPhases = (
+				B287B1AE2F02075100C83BA3 /* Sources */,
+				B287B1AF2F02075100C83BA3 /* Frameworks */,
+				B287B1B02F02075100C83BA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Blocky Jump 2 tvOS";
+			productName = "Blocky Jump 2 tvOS";
+			productReference = B287B1B22F02075100C83BA3 /* Blocky Jump 2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B287B1C12F02075100C83BA3 /* Blocky Jump 2 macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B287B1E02F02075100C83BA3 /* Build configuration list for PBXNativeTarget "Blocky Jump 2 macOS" */;
+			buildPhases = (
+				B287B1BE2F02075100C83BA3 /* Sources */,
+				B287B1BF2F02075100C83BA3 /* Frameworks */,
+				B287B1C02F02075100C83BA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Blocky Jump 2 macOS";
+			productName = "Blocky Jump 2 macOS";
+			productReference = B287B1C22F02075100C83BA3 /* Blocky Jump 2.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B287B1942F02074900C83BA3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					B287B1A02F02075100C83BA3 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					B287B1B12F02075100C83BA3 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					B287B1C12F02075100C83BA3 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = B287B1972F02074900C83BA3 /* Build configuration list for PBXProject "Blocky Jump 2" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B287B1932F02074900C83BA3;
+			productRefGroup = B287B1A22F02075100C83BA3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B287B1A02F02075100C83BA3 /* Blocky Jump 2 iOS */,
+				B287B1B12F02075100C83BA3 /* Blocky Jump 2 tvOS */,
+				B287B1C12F02075100C83BA3 /* Blocky Jump 2 macOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B287B19F2F02075100C83BA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B287B1CF2F02075100C83BA3 /* GameScene.sks in Resources */,
+				B287B1AA2F02075100C83BA3 /* Base in Resources */,
+				B287B1CC2F02075100C83BA3 /* Actions.sks in Resources */,
+				B287B1AD2F02075100C83BA3 /* Base in Resources */,
+				B287B1D52F02075100C83BA3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B287B1B02F02075100C83BA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B287B1D02F02075100C83BA3 /* GameScene.sks in Resources */,
+				B287B1BA2F02075100C83BA3 /* Base in Resources */,
+				B287B1CD2F02075100C83BA3 /* Actions.sks in Resources */,
+				B287B1BD2F02075100C83BA3 /* Base in Resources */,
+				B287B1D62F02075100C83BA3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B287B1C02F02075100C83BA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B287B1CA2F02075100C83BA3 /* Base in Resources */,
+				B287B1D12F02075100C83BA3 /* GameScene.sks in Resources */,
+				B287B1D72F02075100C83BA3 /* Assets.xcassets in Resources */,
+				B287B1CE2F02075100C83BA3 /* Actions.sks in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B287B19D2F02075100C83BA3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B287B1D22F02075100C83BA3 /* GameScene.swift in Sources */,
+				B287B1A72F02075100C83BA3 /* GameViewController.swift in Sources */,
+				B287B1A52F02075100C83BA3 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B287B1AE2F02075100C83BA3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B287B1D32F02075100C83BA3 /* GameScene.swift in Sources */,
+				B287B1B72F02075100C83BA3 /* GameViewController.swift in Sources */,
+				B287B1B52F02075100C83BA3 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B287B1BE2F02075100C83BA3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B287B1D42F02075100C83BA3 /* GameScene.swift in Sources */,
+				B287B1C72F02075100C83BA3 /* GameViewController.swift in Sources */,
+				B287B1C52F02075100C83BA3 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		B287B1A82F02075100C83BA3 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B287B1A92F02075100C83BA3 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		B287B1AB2F02075100C83BA3 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B287B1AC2F02075100C83BA3 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		B287B1B82F02075100C83BA3 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B287B1B92F02075100C83BA3 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		B287B1BB2F02075100C83BA3 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B287B1BC2F02075100C83BA3 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		B287B1C82F02075100C83BA3 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B287B1C92F02075100C83BA3 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		B287B1D82F02075100C83BA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B287B1D92F02075100C83BA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B287B1DB2F02075100C83BA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N668373QWG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Game-Development.Blocky-Jump-2";
+				PRODUCT_NAME = "Blocky Jump 2";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B287B1DC2F02075100C83BA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N668373QWG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Game-Development.Blocky-Jump-2";
+				PRODUCT_NAME = "Blocky Jump 2";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B287B1DE2F02075100C83BA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "tvOS App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N668373QWG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Game-Development.Blocky-Jump-2";
+				PRODUCT_NAME = "Blocky Jump 2";
+				SDKROOT = appletvos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.5;
+			};
+			name = Debug;
+		};
+		B287B1DF2F02075100C83BA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "tvOS App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N668373QWG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Game-Development.Blocky-Jump-2";
+				PRODUCT_NAME = "Blocky Jump 2";
+				SDKROOT = appletvos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.5;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B287B1E12F02075100C83BA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Blocky Jump 2 macOS/Blocky_Jump_2_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N668373QWG;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Game-Development.Blocky-Jump-2";
+				PRODUCT_NAME = "Blocky Jump 2";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B287B1E22F02075100C83BA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Blocky Jump 2 macOS/Blocky_Jump_2_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N668373QWG;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Game-Development.Blocky-Jump-2";
+				PRODUCT_NAME = "Blocky Jump 2";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B287B1972F02074900C83BA3 /* Build configuration list for PBXProject "Blocky Jump 2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B287B1D82F02075100C83BA3 /* Debug */,
+				B287B1D92F02075100C83BA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B287B1DA2F02075100C83BA3 /* Build configuration list for PBXNativeTarget "Blocky Jump 2 iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B287B1DB2F02075100C83BA3 /* Debug */,
+				B287B1DC2F02075100C83BA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B287B1DD2F02075100C83BA3 /* Build configuration list for PBXNativeTarget "Blocky Jump 2 tvOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B287B1DE2F02075100C83BA3 /* Debug */,
+				B287B1DF2F02075100C83BA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B287B1E02F02075100C83BA3 /* Build configuration list for PBXNativeTarget "Blocky Jump 2 macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B287B1E12F02075100C83BA3 /* Debug */,
+				B287B1E22F02075100C83BA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B287B1942F02074900C83BA3 /* Project object */;
+}
